@@ -140,13 +140,13 @@ Candidates who are talented, passionate, and self-motivated, with backgrounds in
 
 {% capture col1 %}
 
-{% include figure.html image="images/Contact/grouppic5.jpg" caption="Lab meeting" %}
+{% include figure.html image="images/Contact/grouppic6.jpg" caption="Group Meeting" %}
 
 {% endcapture %}
 
 {% capture col2 %}
 
-{% include figure.html image="images/Contact/gouppic4.png" caption="With Yelab big family" %}
+{% include figure.html image="images/Contact/grouppic7.jpg" caption="With Yelab big family" %}
 
 {% endcapture %}
 
