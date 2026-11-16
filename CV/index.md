@@ -50,7 +50,7 @@ Dr. Linley Li Lin is currently an associate professor at Shanghai Jiao Tong Univ
 - 2021 Best Cover Article Award, JIOHS journal
 - 2019 Best Paper Award, The 9th International Multidisciplinary Conference on Optofluidics
 
-##### Advisor Awards
+#### Advisor Awards
 
 - 2024 China International College Students Innovation Competition, Gold Medal (Student: Zongyu WU, Haoqiang XIE, Yang LUO, Han GU,互联网+国际大学生创新创业竞赛全国金奖)
 - 2024 Shanghai International College Students Innovation Competition, Champion (Student: Zongyu WU, Haoqiang XIE, Yang LUO, Han GU, 互联网+国际大学生创新创业竞赛上海赛冠军)
@@ -60,6 +60,8 @@ Dr. Linley Li Lin is currently an associate professor at Shanghai Jiao Tong Univ
 - 2022 National College Student Biomedical Engineering Innovation Design Competition Advisor Award (全国大学生生物医学工程创新设计竞赛).
 
 ### PUBLICATIONS
+
+#### Journal papers
 
 Journal publications see [publication list](http://linlab-sjtu.com/publications).
 
