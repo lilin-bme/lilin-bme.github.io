@@ -57,7 +57,6 @@ text=text
 - Aug 25, 2026: Prof. Lin received NSFC general funding grants. Congrats! (祝贺团队获国自然面上基金)
 - July 24, 2026: We have successfully organized the 1st Biomedical Raman International Summer School (BRISS)! [link1](https://mp.weixin.qq.com/s/n5n2gR8gMlpe8Dkst91Lxg),[link2](https://www.instrument.com.cn/netshow/SH100344/news_959763.htm)
 - June 30, 2026: Congrats to Shiyan for graduation with the PhD degree!!
-- May 24, 2026: We are organizing the 1st Biomedical Raman International Summer School (BRISS). Welcome to join us! [link](https://bme.sjtu.edu.cn/Web/Show/4246)
 - Mar 28, 2026: Congrats to Rongrong for graduation with the master degree!!
 - Jan 16, 2026: Dr. Lin was selected as 2026 Nanoscale Emerging Investigator.
 - Jan 16, 2026: We developed flexible plasmonic SERS hydrogel patches for metabolite sensing on bio-interfaces. Published on *Nanoscale*. [link](https://pubs.rsc.org/en/content/articlelanding/2026/nr/d5nr04403k)
