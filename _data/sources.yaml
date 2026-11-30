@@ -1,3 +1,14 @@
+- id: doi:10.1021/acsami.6c16163
+  image: images/Papers/2026-ACS AMI.jpg
+  authors:
+  - Xuanting Liu
+  - Jiaying Song
+  - Li Fan
+  - Zehou Su
+  - Haoqiang Xie
+  - Jian Ye
+  - <strong>Linley Li Lin*</strong>
+
 - id: doi:10.1021/acsnano.6c05667
   image: images/Papers/2026-ACS Nano.jpg
   authors:
