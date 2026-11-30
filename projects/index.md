@@ -42,6 +42,8 @@ Modern cancer diagnosis requires histological, molecular and genomic tumor analy
 {% include feature.html image="images/projects/Projects-01.jpg"  title="AI-assisted Raman diagnosis of cancers" text=text %}
 
 Representative papers:
+- Xuanting Liu, Jiaying Song, Li Fan, Zehou Su, Haoqiang Xie, Jian Ye, and Linley Li Lin*. [Two-Stage Machine Learning-Assisted Multiplex Catecholamine Quantification in Artificial Urine on a Surface-Enhanced Raman Scattering Paper](https://doi.org/10.1021/acsami.6c16163). ACS Applied Materials & Interfaces, 2026, ASAP.
+- Shiyan Fang, Xiaojie Ai, Zecai Lin, Siyi Wu, Haoqiang Xie, Junqing Yang, Huanghua Liu, Zirui He, Pei Xu, Rile Wu, Zhou Chen*, Anzhu Gao*, Linley Li Lin*, and Jian Ye*. [Endoscopic Raman robot for upper gastrointestinal tumor diagnosis](https://doi.org/10.1002/viw.20250088). VIEW, 2025, 6, 20250088.
 - Bowen Shi, Wenfang Wang, Shiyan Fang, Siyi Wu, Lan Zhu, Yong Chen, Haipeng Dong, Fuhua Yan, Fei Yuan, Jian Ye*, Huan Zhang*, and Linley Li Lin*. [Raman spectroscopy analysis combined with computed tomography imaging to identify microsatellite instability in gastric cancers](https://doi.org/10.1016/j.saa.2024.125062). Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2025, 325, 125062.
 - Shiyan Fang, Pei Xu, Siyi Wu, Zhou Chen, Junqing Yang, Haibo Xiao, Fangbao Ding, Shuchun Li, Jin Sun,·Zirui He, Jian Ye*, and Linley Li Lin*.
 [Raman fiber-optic probe for rapid diagnosis of gastric and esophageal tumors with machine learning analysis or similarity assessments: a comparative study](https://doi.org/10.1007/s00216-024-05545-w). Analytical and Bioanalytical Chemistry, 2024, 416, 6759.
