@@ -77,4 +77,5 @@ Nanomaterials have emerging applications in medical implants, cell delivery, and
 {% include feature.html image="images/projects/cell3.jpg" title="Exploring bio-material interfaces in cellular scenarios" flip=true style="bare" text=text %}
 
 Representative papers:
+- Zongyu Wu, Rongrong Guo, Yutong Zhou, Xinyuan Bi, Linley Li Lin*, and Jian Ye*. [Predominance of the Noncell-Mediated Migration Mechanism for Large Nanoparticles into Sentinel Lymph Nodes](https://doi.org/10.1021/acsnano.6c05667). ACS Nano, 2026, 20, 18428.
 - Yuqing Gu, Siyi Wu, Zhewen Luo, Linley Li Lin*, and Jian Ye. [Oppositely-Charged Silver Nanoparticles Enable Selective SERS Molecular Enhancement through Electrostatic Interactions](https://doi.org/10.1016/j.saa.2024.124852). Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2024, 322, 124852.
