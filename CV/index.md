@@ -88,7 +88,7 @@ Journal publications see [publication list](http://linlab-sjtu.com/publications)
 ### GRANTS
 
 - National Science Foundation of China (NSFC), PI, 2027-2030, *Large-spot spatially offset Raman for intraoperative surgical guidance and the three-dimensional lesion reconstruction*
-- National Key Research and Development Program of China, 2M, sub-project PI, 2024-2027.
+- Shanghai Jiao Tong University Medicine-Engineering Program, co-PI, 2026-2028, *Multi-modal Raman diagnosis and treatment of child ITP*
 - Shanghai Jiao Tong University Medicine-Engineering Program, co-PI, 2024-2026, *AI-assisted diagnosis and delineation of esophageal cancer lesion using the portable Raman system*
 - National Science Foundation of China (NSFC), PI, 2024-2027, *Deep Raman techniques for the non-invasive photosafe detection and depth estimation of in vivo lesions*
 - Shanghai Science and Technology Research Program, 1M, sub-project PI, 2021-2023, *Raman fiber-optics and micromedical robot based spectroscopic tumor biopsy*
