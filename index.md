@@ -105,14 +105,14 @@ text=text
 ## TEAM
 
 - Dr. Li LIN, PI (see CV \[[Link](/CV/)])
-- Zehou SU, PhD student since 2023
-- Haoqiang XIE, PhD student since 2024
-- Li FAN, PhD student since 2024
-- Ping SUN, PhD student since 2025
-- Yutong ZHOU, PhD student since 2025
-- Baihui NIE, PhD student since 2026
-- Yuhang ZHOU, PhD student since 2026
-- Han SHEN, Master's student since 2024
+- Zehou SU, PhD student since 2023 (Dalian University of Technology: M.S. Fine Chemical Engineering)
+- Haoqiang XIE, PhD student since 2024 (Shanghai Jiao Tong University: B.S. Biomedical Engineering)
+- Li FAN, PhD student since 2024 (Shanghai Normal University: M.S. Polymer Chemistry and Physics)
+- Ping SUN, PhD student since 2025 (Wuhan University of Technology: M.S. Biomedical Engineering)
+- Yutong ZHOU, PhD student since 2025 (Shanghai Jiao Tong University: M.S. Biomedical Engineering)
+- Baihui NIE, PhD student since 2026 (ShanghaiTech University: M.S. Physical Optics)
+- Yuhang ZHOU, PhD student since 2026 (Central South University: B.S. Biomedical Engineering)
+- Han SHEN, Master's student since 2024 (Sun Yat-sen University: B.S. Biomedical Engineering)
 - Xinyi LIU, Joint Master's student with Xinhua Hospital, since 2024
 - Xuanting LIU, Undergraduate student, Shanghai Jiao Tong University, since 2023
 - Our team collaborates closely with the Ye Lab. More members can be found on the Ye Lab website \[[Yelab@SJTU](http://www.yelab.sjtu.edu.cn/)]
