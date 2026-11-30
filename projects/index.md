@@ -39,7 +39,7 @@ Modern cancer diagnosis requires histological, molecular and genomic tumor analy
 
 {% endcapture %}
 
-{% include feature.html image="images/projects/Projects-01.jpg"  title="Label-free Raman spectroscopy for cancer diagnosis" text=text %}
+{% include feature.html image="images/projects/Projects-01.jpg"  title="AI-assisted Raman diagnosis of cancers" text=text %}
 
 Representative papers:
 - Bowen Shi, Wenfang Wang, Shiyan Fang, Siyi Wu, Lan Zhu, Yong Chen, Haipeng Dong, Fuhua Yan, Fei Yuan, Jian Ye*, Huan Zhang*, and Linley Li Lin*. [Raman spectroscopy analysis combined with computed tomography imaging to identify microsatellite instability in gastric cancers](https://doi.org/10.1016/j.saa.2024.125062). Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2025, 325, 125062.
