@@ -10,6 +10,7 @@
   tags:
   - GERTs
   - Sentinel lymph node
+  description: 'In the TOC, "call-mediated" (bottom right) should read "cell-mediated." This slipped through during revision when the first author was exhausted for rounds of editing. We decide to leave it as is—honest proof the figure was hand-drawn, not AI-generated.'
 
 
 - id: doi:10.1021/acs.analchem.5c07804
