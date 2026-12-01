@@ -406,29 +406,6 @@
   - Gastric tumor
   - EDRS
   - Euclidean distance-based Raman spectroscopy
-- id: doi:10.1021/acssensors.4c01873
-  title: Multiwavelength Surface-Enhanced Raman Scattering Fingerprints of Human Urine
-    for Cancer Diagnosis
-  authors:
-  - Yuqing Gu
-  - Jiayi Wang
-  - Zhewen Luo
-  - Xingyi Luo
-  - Linley Li Lin
-  - Shuang Ni
-  - Cong Wang
-  - Haoran Chen
-  - Zehou Su
-  - Yao Lu
-  - Li-Yong Gan
-  - Zhou Chen
-  - Jian Ye
-  publisher: ACS Sensors
-  date: '2024-10-18'
-  link: https://doi.org/g8nmvz
-  orcid: 0000-0002-8079-5768
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1002/smll.202402235
   title: "NIR\u2010II Surface\u2010Enhanced Raman Scattering Nanoprobes in Biomedicine:\
     \ Current Impact and Future Directions"
@@ -760,20 +737,6 @@
   tags:
   - SERS
   - Metabolite detection
-- id: doi:10.1109/3m-nano49087.2021.9599773
-  title: Silver nanocubes-based bimetallic core-shell surface-enhanced Raman scattering
-    nanoprobes for cell imaging
-  authors:
-  - Jiao Peng
-  - Li Lin
-  - Jian Ye
-  publisher: 2021 IEEE International Conference on Manipulation, Manufacturing and
-    Measurement on the Nanoscale (3M-NANO)
-  date: '2021-08-02'
-  link: https://doi.org/gsn3q3
-  orcid: 0000-0002-8079-5768
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1142/S1793545821410017
   title: Optical penetration of surface-enhanced micro-scale spatial offset Raman
     spectroscopy in turbid gel and biological tissue
@@ -789,26 +752,6 @@
   - Au nanorod
   - SERS
   - detection depth assessment
-- id: doi:10.1515/nanoph-2021-0116
-  title: "Probing electron transport in plasmonic molecular junctions with two\u2010\
-    photon luminescence spectroscopy"
-  authors:
-  - Qiang Zhang
-  - Danjun Liu
-  - Qun Ren
-  - Nicolae C. Panoiu
-  - Li Lin
-  - Jian Ye
-  - Yang Huang
-  - "Shao\u2010Ding Liu"
-  - Chi Wah Leung
-  - Dangyuan Lei
-  publisher: Nanophotonics
-  date: '2021-06-09'
-  link: https://doi.org/gkhk87
-  orcid: 0000-0002-8079-5768
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1063/5.0047578
   title: Surface-enhanced Raman scattering nanotags for bioimaging
   authors: Li Lin, Xinyuan Bi, Yuqing Gu, Fu Wang, Jian Ye*
