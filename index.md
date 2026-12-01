@@ -105,9 +105,11 @@ text=text
 ## TEAM
 
 - Dr. Li LIN, PI (see CV \[[Link](/CV/)])
+- Shuang NI, PhD student since 2022 (Northeastern University: B.S. Biomedical Engineering)
 - Zehou SU, PhD student since 2023 (Dalian University of Technology: M.S. Fine Chemical Engineering)
 - Haoqiang XIE, PhD student since 2024 (Shanghai Jiao Tong University: B.S. Biomedical Engineering)
 - Li FAN, PhD student since 2024 (Shanghai Normal University: M.S. Polymer Chemistry and Physics)
+- Wensi HUANG, PhD student since 2024 (University of Chinese Academy of Sciences: M.S. Pharmaceutical Analysis)
 - Ping SUN, PhD student since 2025 (Wuhan University of Technology: M.S. Biomedical Engineering)
 - Yutong ZHOU, PhD student since 2025 (Shanghai Jiao Tong University: M.S. Biomedical Engineering)
 - Baihui NIE, PhD student since 2026 (ShanghaiTech University: M.S. Physical Optics)
