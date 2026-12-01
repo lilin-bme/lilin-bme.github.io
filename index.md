@@ -116,6 +116,8 @@ text=text
 - Yuhang ZHOU, PhD student since 2026 (Central South University: B.S. Biomedical Engineering)
 - Han SHEN, Master's student since 2024 (Sun Yat-sen University: B.S. Biomedical Engineering)
 - Xinyi LIU, Joint Master's student with Xinhua Hospital, since 2024
+- Limei CHEN, Master's student since 2025 (Shanghai Jiao Tong University: B.S. Biomedical Engineering)
+- Jiajun LIN, Master's student since 2026 (Sichuan University: B.S. Biomedical Engineering)
 - Xuanting LIU, Undergraduate student, Shanghai Jiao Tong University, since 2023
 - Our team collaborates closely with the Ye Lab. More members can be found on the Ye Lab website \[[Yelab@SJTU](http://www.yelab.sjtu.edu.cn/)]
 
