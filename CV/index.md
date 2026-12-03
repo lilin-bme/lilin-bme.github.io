@@ -82,6 +82,7 @@ Journal publications see [publication list](http://linlab-sjtu.com/publications)
 
 ### SERVICE
 
+- Organizer, First Biomedical Raman International Summer School (BRISS), Shanghai, July 2026
 - Early Career Editorial Board, *ACS Applied Materials & Interfaces* (2025-2027)
 - Journal Reviewer (*Chemical Society Reviews, Analytical Chemistry, ACS Omega, ACS Applied Electronic Materials, Nature Communications, Journal of Materials Chemistry B, Environmental Science & Technology, Biosensors and Bioelectronics, IEEE Transactions on Biomedical Engineering, Optics and Lasers in Engineering, Applied Materials Today, Chemical Engineering Journal, Nanophotonics, Biosensors, Bioengineering and Translational Medicine, Photonics, Lab Investigations, etc.*)
 

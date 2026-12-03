@@ -149,6 +149,22 @@
    - Sentinel lymph node detection
    - Non-human primates
   
+- id: doi:10.1021/acssensors.4c01873
+  authors:
+  - Yuqing Gu
+  - Jiayi Wang
+  - Zhewen Luo
+  - Xingyi Luo
+  - Linley Li Lin
+  - Shuang Ni
+  - Cong Wang
+  - Haoran Chen
+  - Zehou Su
+  - Yao Lu
+  - Li-Yong Gan
+  - Zhou Chen
+  - Jian Ye
+
 - id: doi:10.1021/acsnano.4c12469
   title: In Vivo Surface-Enhanced Transmission Raman Spectroscopy and Impact of Frozen Biological Tissues on Lesion Depth Prediction
   image: images/Papers/2024ACS Nano.png

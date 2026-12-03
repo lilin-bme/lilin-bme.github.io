@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Publications
 
-- Publications >50, citation 2499, H-index 26, i10-index 37 (Updated Nov 2026)
+- Publications >50, citation 2845, H-index 27, i10-index 37 (Updated Dec 2026)
 - (*) indicates corresponding authors.
 - Since 2024, the published name has been changed from ‘Li Lin’ to ‘Linley Li Lin’.
   

@@ -58,6 +58,7 @@ text=text
 - Jul 24, 2026: We successfully organized the First Biomedical Raman International Summer School (BRISS)! [link1](https://mp.weixin.qq.com/s/n5n2gR8gMlpe8Dkst91Lxg), [link2](https://www.instrument.com.cn/netshow/SH100344/news_959763.htm)
 - Jun 30, 2026: Congrats to Shiyan on graduating with his PhD!
 - Jun 30, 2026: We revealed that noncell-mediated (passive) migration is the dominant mechanism by which large nanoparticles (>100 nm) enter sentinel lymph nodes. Published in *ACS Nano*. [link](https://pubs.acs.org/ancac3/article/20/25/18428/5170437/Predominance-of-the-Noncell-Mediated-Migration)
+- Jun 08, 2026: We developed a deep learning-based approach to restore transmission Raman spectra distorted after propagating through biological tissue. Published in *Analytical Chemistry*. [link](https://doi.org/10.1021/acs.analchem.5c07804)
 - Mar 28, 2026: Congrats to Rongrong on graduating with her master's degree!
 - Jan 16, 2026: Dr. Lin was selected as 2026 Nanoscale Emerging Investigator.
 - Jan 16, 2026: We developed flexible plasmonic SERS hydrogel patches for metabolite sensing at bio-interfaces. Published in *Nanoscale*. [link](https://pubs.rsc.org/en/content/articlelanding/2026/nr/d5nr04403k)
